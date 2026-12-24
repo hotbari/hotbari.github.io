@@ -142,6 +142,7 @@ pwa:
     # shares the same domain name as the current website.
     deny_paths:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
+      - "/gohyang-women-biz" # 같은 도메인의 고향사랑 여성기업 답례품 사이트는 캐시하지 않음
 
 paginate: 10
 
